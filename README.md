@@ -167,21 +167,47 @@ Customer Places Order → Stock Deduction Trigger Fires
 
 ---
 
-## 📸 Screenshots
+## 📸 Screenshots - Key Features
 
-### Dashboard & Interface
-- **Custom App Interface** - Main dashboard view
-- **Customer Creation** - Customer onboarding screen
-- **Product Catalog** - Product listing and details
-- **Sign Up Page** - User registration interface
+### 🎯 Main Application Dashboard
+![Custom App for HandsMen Threads](project%20screenshots/Custom%20App%20for%20HandsMen%20Threads%20.png)
+*HandsMen Threads Custom Application - Main Dashboard View*
 
-### Automation & Workflows
-- **Order Confirmation Flow** - Automated order processing
-- **Low Stock Alert Flow** - Inventory monitoring
-- **Loyalty Status Update** - Customer status management
-- **Email Templates** - Professional email designs
+---
 
-*See the `project screenshots/` folder for detailed visual walkthrough*
+### 👥 Customer Management System
+![Customer Creation](project%20screenshots/Customer%20creation%20in%20HandsMen%20Threads.png)
+*Customer Creation Interface - Add and manage customer profiles*
+
+---
+
+### 📦 Product Inventory Management
+![Products Listing](project%20screenshots/Products%20in%20HandsMen%20Threads.png)
+*Products Catalog - View and manage inventory items*
+
+---
+
+### 📋 Order Processing Workflow
+![Order Confirmation](project%20screenshots/Order%20Confirmation.png)
+*Order Confirmation - Real-time order tracking and management*
+
+---
+
+### 📧 Automated Email Notifications
+![Order Confirmation Email](project%20screenshots/Order%20confirmation%20email.png)
+*Order Confirmation Email - Automatic customer notifications*
+
+---
+
+### 🔔 Alert System
+![Low Stock Alert Flow](project%20screenshots/Low%20stock%20alert%20flow%20.png)
+*Low Stock Alert Flow - Automated inventory monitoring and alerts*
+
+---
+
+### 🎯 Sign Up & Registration
+![Sign Up Page](project%20screenshots/Sign%20Up%20page.png)
+*User Registration Page - Customer onboarding process*
 
 ---
 
