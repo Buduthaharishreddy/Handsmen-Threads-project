@@ -2,7 +2,14 @@
 
 A comprehensive e-commerce platform for HandsMen Threads featuring custom applications, inventory management, order processing, and customer relationship management.
 
-## 📋 Table of Contents
+## � Quick Links
+
+- **🌐 Live Salesforce Platform**: [View HandsMen Threads Customer Management](https://orgfarm-08986c0bf1-dev-ed.develop.lightning.force.com/lightning/o/HandsMen_Customer__c/list?filterName=__Recent)
+- **:octocat: GitHub Repository**: [GitHub Project](https://github.com/Buduthaharishreddy/Handsmen-Threads-project)
+
+---
+
+## �📋 Table of Contents
 
 - [Features](#features)
 - [Project Overview](#project-overview)
